@@ -234,21 +234,41 @@
 
     <figure class="dg rv">
       <div class="tw">
-        <object class="dg-fig" type="image/svg+xml" data="assets/imagens/diagrama-caso-de-uso.svg" role="img" aria-label="Diagrama de casos de uso: Comprador, Gestor e Fornecedor e as oito funções do sistema"><img src="assets/imagens/diagrama-caso-de-uso.svg" alt="Diagrama de casos de uso: Comprador, Gestor e Fornecedor e as oito funções do sistema"></object>
+        <object class="dg-fig uc" type="image/svg+xml" data="assets/imagens/diagrama-caso-de-uso.svg" role="img" aria-label="Diagrama de casos de uso com Comprador, Gestor, Fornecedor, Sistema de automação e ERP"><img src="assets/imagens/diagrama-caso-de-uso.svg" alt="Diagrama de casos de uso com Comprador, Gestor, Fornecedor, Sistema de automação e ERP"></object>
       </div>
       <figcaption>
-        <p class="dg-cap"><b>Casos de uso.</b> A linha mostra quem participa de cada função, não quem a inicia. O fornecedor não usa o sistema: recebe o pedido e responde por e-mail. Preto indica etapa automática, branco indica ação de uma pessoa e amarelo indica a decisão humana antes do registro.</p>
+        <p class="dg-cap"><b>Casos de uso.</b> Notação UML com cinco atores. O Gestor herda os casos do Comprador. O Fornecedor é externo e só troca e-mails com o sistema. O Sistema de automação executa as etapas automáticas e o ERP recebe a compra aprovada.</p>
         <a class="btn sm" href="assets/imagens/diagrama-caso-de-uso.svg" target="_blank" rel="noopener">Tela cheia →</a>
       </figcaption>
     </figure>
 
     <figure class="dg rv">
       <div class="tw">
-        <object class="dg-fig er" type="image/svg+xml" data="assets/imagens/diagrama-relacionamento.svg" role="img" aria-label="Diagrama de relacionamento: requisição, item solicitado, material, fornecedor, cotação, cálculo de custo e revisão humana"><img src="assets/imagens/diagrama-relacionamento.svg" alt="Diagrama de relacionamento: requisição, item solicitado, material, fornecedor, cotação, cálculo de custo e revisão humana"></object>
+        <object class="dg-fig cl" type="image/svg+xml" data="assets/imagens/diagrama-classes.svg" role="img" aria-label="Diagrama de classes com as classes de domínio, atributos, métodos e multiplicidades"><img src="assets/imagens/diagrama-classes.svg" alt="Diagrama de classes com as classes de domínio, atributos, métodos e multiplicidades"></object>
       </div>
       <figcaption>
-        <p class="dg-cap"><b>Relacionamento.</b> Uma requisição contém itens, cada item recebe cotações de fornecedores diferentes e cada cotação gera um cálculo de custo. A requisição passa por revisão humana. Modelo simplificado e em proposta; a versão completa está na <a href="https://github.com/elloNicole/ProcuramentIntelligence/blob/main/docs/arquitetura.md">documentação de arquitetura</a>.</p>
-        <a class="btn sm" href="assets/imagens/diagrama-relacionamento.svg" target="_blank" rel="noopener">Tela cheia →</a>
+        <p class="dg-cap"><b>Classes.</b> Mostra as classes de domínio com atributos, métodos e multiplicidades. O losango preto indica composição, quando a parte só existe junto do todo.</p>
+        <a class="btn sm" href="assets/imagens/diagrama-classes.svg" target="_blank" rel="noopener">Tela cheia →</a>
+      </figcaption>
+    </figure>
+
+    <figure class="dg rv">
+      <div class="tw">
+        <object class="dg-fig er" type="image/svg+xml" data="assets/imagens/modelo-dados.svg" role="img" aria-label="Modelo de dados: requisição, item solicitado, material, fornecedor, cotação, cálculo de custo e revisão humana"><img src="assets/imagens/modelo-dados.svg" alt="Modelo de dados: requisição, item solicitado, material, fornecedor, cotação, cálculo de custo e revisão humana"></object>
+      </div>
+      <figcaption>
+        <p class="dg-cap"><b>Modelo de dados.</b> Visão conceitual das sete entidades centrais. Uma requisição contém itens, cada item recebe cotações de fornecedores diferentes e cada cotação gera um cálculo de custo antes da revisão humana.</p>
+        <a class="btn sm" href="assets/imagens/modelo-dados.svg" target="_blank" rel="noopener">Tela cheia →</a>
+      </figcaption>
+    </figure>
+
+    <figure class="dg rv">
+      <div class="tw">
+        <object class="dg-fig der" type="image/svg+xml" data="assets/imagens/diagrama-entidade-relacionamento.svg" role="img" aria-label="Diagrama entidade-relacionamento com as dezesseis tabelas do banco"><img src="assets/imagens/diagrama-entidade-relacionamento.svg" alt="Diagrama entidade-relacionamento com as dezesseis tabelas do banco"></object>
+      </div>
+      <figcaption>
+        <p class="dg-cap"><b>Entidade-relacionamento.</b> Modelo físico com as dezesseis tabelas do PostgreSQL, chaves e cardinalidades na notação pé de galinha. Restrições e índices estão na <a href="https://github.com/elloNicole/ProcuramentIntelligence/blob/main/docs/arquitetura.md">documentação de arquitetura</a>.</p>
+        <a class="btn sm" href="assets/imagens/diagrama-entidade-relacionamento.svg" target="_blank" rel="noopener">Tela cheia →</a>
       </figcaption>
     </figure>
   </div>

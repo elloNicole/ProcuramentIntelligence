@@ -437,6 +437,9 @@ h1{font-size:clamp(2.6rem,min(8.4vw,13vh + 3vw),7.4rem)}
 .dg:last-of-type{margin-bottom:0}
 .dg-fig{display:block;width:100%;min-width:720px;aspect-ratio:960/616;border:0}
 .dg-fig.er{aspect-ratio:960/600}
+.dg-fig.uc{aspect-ratio:1100/770}
+.dg-fig.cl{aspect-ratio:1390/1110;min-width:960px}
+.dg-fig.der{aspect-ratio:1540/1120;min-width:1040px}
 .dg-fig img{width:100%;height:auto}
 .dg figcaption{display:flex;gap:16px 32px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;margin-top:16px}
 .dg-cap{font-size:.92rem;color:var(--mut);max-width:72ch}

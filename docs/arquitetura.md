@@ -26,13 +26,23 @@ flowchart LR
 | PostgreSQL | Persistência de cotações, fornecedores e decisões |
 | Modelo de linguagem | Tratamento das exceções da triagem |
 
-## Modelo de dados (proposta)
+## Banco de dados
 
-Banco relacional (PostgreSQL, administrado pelo NocoDB). Os tipos abaixo são os planejados; valores monetários usam `numeric(14,2)`, alíquotas `numeric(6,3)` e quantidades `numeric(14,3)`.
+O banco é relacional, em PostgreSQL administrado pelo NocoDB. A documentação separa dois níveis:
+
+- **Modelo de dados:** visão conceitual com as sete entidades centrais. Imagem em [modelo-dados.svg](../assets/imagens/modelo-dados.svg).
+- **Diagrama entidade-relacionamento:** modelo físico com as dezesseis tabelas, chaves e cardinalidades. Imagem em [diagrama-entidade-relacionamento.svg](../assets/imagens/diagrama-entidade-relacionamento.svg).
+
+Os dois aparecem junto com os diagramas de casos de uso e de classes em [diagramas.md](diagramas.md).
+
+### DER em texto
+
+Valores monetários usam `numeric(14,2)`, alíquotas usam `numeric(6,3)` e quantidades usam `numeric(14,3)`. O bloco abaixo é a versão em texto do DER e renderiza direto no GitHub.
 
 ```mermaid
 erDiagram
   CLIENTE ||--o{ USUARIO : possui
+  USUARIO ||--o{ REQUISICAO_CLIENTE : cria
   CLIENTE ||--o{ REQUISICAO_CLIENTE : solicita
   PORTO ||--o{ REQUISICAO_CLIENTE : destino
   REQUISICAO_CLIENTE ||--|{ ITEM_SOLICITADO : contem

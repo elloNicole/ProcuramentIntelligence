@@ -6,6 +6,8 @@ Estado: **em desenvolvimento**. Estão implementados o recebimento de cotações
 
 Automatizar, para uma linha de produtos piloto de uma PME importadora parceira, o ciclo de cotação: receber propostas, padronizar, calcular o custo total por fornecedor, comparar e entregar o resultado após validação humana.
 
+**Alinhamento com a ONU:** o projeto contribui com o ODS 9, Indústria, Inovação e Infraestrutura. A meta 9.3 pede mais integração das pequenas empresas às cadeias de valor e aos mercados. A automação da cotação internacional aproxima a PME do comércio exterior com custo menor e decisões mais seguras.
+
 **Fora do escopo desta fase:** emissão de documentos fiscais, desembaraço aduaneiro, pagamento e substituição do ERP ou do despachante.
 
 ## Requisitos funcionais
@@ -22,10 +24,10 @@ Automatizar, para uma linha de produtos piloto de uma PME importadora parceira, 
 | RF08 | Entregar os dados validados ao ERP e emitir alertas (inclusive via WhatsApp) | Planejada |
 | RF09 | Simular o custo total de três propostas com dados informados pelo usuário | Implementada (demonstração) |
 | RF10 | Consultar a API da Receita Federal e alíquotas ao vivo | Planejada |
+| RF11 | Exibir dashboards de custos e desempenho de fornecedores | Planejada |
 | RF12 | Navegar por painel, pedidos, fornecedores e materiais, com urgência por material | Implementada (protótipo) |
 | RF13 | Simular impostos e custo efetivo por cenário, regime e porto | Implementada (protótipo, alíquotas ilustrativas) |
 | RF14 | Revisar o pedido, justificar escolha diferente da sugerida e fechar | Implementada (protótipo) |
-| RF11 | Exibir dashboards de custos e desempenho de fornecedores | Planejada |
 
 ## Requisitos não funcionais
 
