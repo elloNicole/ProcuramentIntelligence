@@ -2,7 +2,7 @@
 
 Sistema que automatiza cotações de importação e a escolha de fornecedores com apoio de inteligência artificial. O foco são pequenas e médias empresas importadoras. Ele trabalha ao lado do ERP: lê as propostas, padroniza os dados, calcula o custo total de cada fornecedor e entrega o resultado depois que uma pessoa valida a decisão.
 
-**Objetivo de Desenvolvimento Sustentável da ONU:** o projeto se alinha ao ODS 9, Indústria, Inovação e Infraestrutura. A meta 9.3 pede mais integração das pequenas empresas às cadeias de valor e aos mercados. Ao tirar o trabalho manual da cotação internacional, o sistema ajuda a PME a importar com custo menor e decisões mais seguras.
+**Objetivos de Desenvolvimento Sustentável da ONU:** o projeto se alinha principalmente ao ODS 9, Indústria, Inovação e Infraestrutura. A meta 9.3 pede mais integração das pequenas empresas às cadeias de valor e aos mercados. Ao tirar o trabalho manual da cotação internacional, o sistema ajuda a PME a importar com custo menor e decisões mais seguras. Ele contribui também com o ODS 12, Consumo e Produção Responsáveis: a meta 12.6 incentiva as empresas a adotar práticas sustentáveis, e o escore de fornecedores reserva 20% do peso ao selo ESG. Por fim, apoia o ODS 8, Trabalho Decente e Crescimento Econômico, nas metas 8.2 e 8.3: a automação aumenta a produtividade e fortalece o crescimento das pequenas e médias empresas.
 
 **Projeto Interdisciplinar 1** · Gestão da Tecnologia da Informação · IFPR Câmpus Pinhais · 4º período · 2026.02
 
@@ -86,6 +86,8 @@ Abra o `index.html` no navegador ou rode `python3 -m http.server` na pasta e ace
 2. Jeong et al., 2025. E2E process automation leveraging generative AI and IDP-based automation agent. https://arxiv.org/abs/2505.20733
 3. Pumpe e Vallée, 2017. A typology for selecting an appropriate Total Landed Cost method in international supplier selection decisions. *Transportation Research Procedia*, v. 25. https://doi.org/10.1016/j.trpro.2017.05.462
 4. Organização das Nações Unidas. Objetivo de Desenvolvimento Sustentável 9. https://brasil.un.org/pt-br/sdgs/9
+5. Organização das Nações Unidas. Objetivo de Desenvolvimento Sustentável 12. https://brasil.un.org/pt-br/sdgs/12
+6. Organização das Nações Unidas. Objetivo de Desenvolvimento Sustentável 8. https://brasil.un.org/pt-br/sdgs/8
 
 ## Créditos e licença
 

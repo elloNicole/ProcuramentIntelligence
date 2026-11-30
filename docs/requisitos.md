@@ -6,7 +6,7 @@ Estado: **em desenvolvimento**. Estão implementados o recebimento de cotações
 
 Automatizar, para uma linha de produtos piloto de uma PME importadora parceira, o ciclo de cotação: receber propostas, padronizar, calcular o custo total por fornecedor, comparar e entregar o resultado após validação humana.
 
-**Alinhamento com a ONU:** o projeto contribui com o ODS 9, Indústria, Inovação e Infraestrutura. A meta 9.3 pede mais integração das pequenas empresas às cadeias de valor e aos mercados. A automação da cotação internacional aproxima a PME do comércio exterior com custo menor e decisões mais seguras.
+**Alinhamento com a ONU:** o projeto contribui principalmente com o ODS 9, Indústria, Inovação e Infraestrutura. A meta 9.3 pede mais integração das pequenas empresas às cadeias de valor e aos mercados. A automação da cotação internacional aproxima a PME do comércio exterior com custo menor e decisões mais seguras. Contribui também com o ODS 12, Consumo e Produção Responsáveis (meta 12.6), ao incluir o selo ESG como critério no escore de fornecedores, e com o ODS 8, Trabalho Decente e Crescimento Econômico (metas 8.2 e 8.3), ao aumentar a produtividade das pequenas e médias empresas por meio da automação.
 
 **Fora do escopo desta fase:** emissão de documentos fiscais, desembaraço aduaneiro, pagamento e substituição do ERP ou do despachante.
 
